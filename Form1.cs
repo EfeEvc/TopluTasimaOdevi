@@ -7,7 +7,6 @@ public partial class Form1 : Form
         InitializeComponent();
     }
 
-    // 1. Soru: Toplu Taşıma
     private TasimaAraci? AracOlustur()
     {
         if (!int.TryParse(txtKapasite.Text, out int kapasite) || kapasite <= 0)
@@ -49,7 +48,6 @@ public partial class Form1 : Form
         }
     }
 
-    // 2. Soru: Hayvan Sesleri
     private void btnSesCikar_Click(object? sender, EventArgs e)
     {
         string ad = txtHayvanAdi.Text.Trim();
